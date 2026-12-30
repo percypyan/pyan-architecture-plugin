@@ -9,6 +9,20 @@ codex plugin marketplace add "$PWD"
 codex plugin add pyan@pyan-architecture
 ```
 
+Codex enables the plugin on installation. To keep it available only in selected projects, update the existing table in `$CODEX_HOME/config.toml` (by default `~/.codex/config.toml`) after installation.
+
+```toml
+[plugins."pyan@pyan-architecture"]
+enabled = false
+```
+
+In each trusted project that opts in, set the following in `.codex/config.toml` at the repository root. Reuse an existing table if present.
+
+```toml
+[plugins."pyan@pyan-architecture"]
+enabled = true
+```
+
 ## Claude Code
 
 ```sh
