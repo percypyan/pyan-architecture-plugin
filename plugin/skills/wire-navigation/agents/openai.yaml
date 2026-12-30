@@ -1,0 +1,3 @@
+interface:
+  display_name: "Wire navigation"
+  short_description: "Connect routes, overlays and child navigation"

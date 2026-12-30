@@ -1,0 +1,3 @@
+interface:
+  display_name: "Test a Pyan feature"
+  short_description: "Test presenters and configure app launch doubles"

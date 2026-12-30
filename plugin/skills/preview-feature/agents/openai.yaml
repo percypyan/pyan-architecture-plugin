@@ -1,0 +1,3 @@
+interface:
+  display_name: "Preview a feature"
+  short_description: "Preview screens and modules with isolated services"

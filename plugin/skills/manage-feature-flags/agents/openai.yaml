@@ -1,0 +1,3 @@
+interface:
+  display_name: "Manage feature flags"
+  short_description: "Register, roll out and override Pyan feature flags"

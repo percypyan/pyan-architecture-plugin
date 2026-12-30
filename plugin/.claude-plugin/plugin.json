@@ -1,0 +1,6 @@
+{
+  "name": "pyan",
+  "version": "0.1.0",
+  "description": "Build SwiftUI features with PyanArchitecture and use its Swift packages independently.",
+  "author": { "name": "percypyan" }
+}

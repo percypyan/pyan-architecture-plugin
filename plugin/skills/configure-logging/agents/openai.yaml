@@ -1,0 +1,3 @@
+interface:
+  display_name: "Configure logging"
+  short_description: "Set up logging, categories and test capture"

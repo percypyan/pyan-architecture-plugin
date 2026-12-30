@@ -1,0 +1,12 @@
+{
+  "name": "pyan-architecture",
+  "description": "Skills for the Pyan Swift packages.",
+  "owner": { "name": "percypyan" },
+  "plugins": [
+    {
+      "name": "pyan",
+      "source": "./plugin",
+      "description": "Build SwiftUI features with PyanArchitecture and use its Swift packages independently."
+    }
+  ]
+}

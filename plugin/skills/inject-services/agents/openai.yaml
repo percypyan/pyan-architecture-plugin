@@ -1,0 +1,3 @@
+interface:
+  display_name: "Inject services"
+  short_description: "Register and share dependencies across Pyan modules"
